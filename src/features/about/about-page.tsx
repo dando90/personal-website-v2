@@ -1,4 +1,5 @@
 import ProfileImage from "@/components/profile-image";
+import PageSection from "@/components/ui/page-section";
 import SectionHeading from "@/components/ui/section-heading";
 import type { AboutContent } from "@/content/types";
 
@@ -6,11 +7,8 @@ export default function AboutPage({ content }: { content: AboutContent }) {
   const about = content.about;
 
   return (
-    <section
-      aria-labelledby="about-title"
-      className="px-5 py-12 sm:px-8 sm:py-16 lg:py-20"
-    >
-      <div className="mx-auto grid max-w-7xl gap-x-8 gap-y-8 md:grid-cols-[13rem_minmax(0,1fr)] xl:grid-cols-[15rem_minmax(0,1fr)_18rem] xl:items-center">
+    <PageSection headingId="about-title">
+      <div className="grid gap-x-8 gap-y-8 md:grid-cols-[13rem_minmax(0,1fr)] xl:grid-cols-[15rem_minmax(0,1fr)_18rem] xl:items-center">
         <ProfileImage alt={about.imageAlt} />
         <div>
           <SectionHeading
@@ -39,6 +37,6 @@ export default function AboutPage({ content }: { content: AboutContent }) {
           </ol>
         </aside>
       </div>
-    </section>
+    </PageSection>
   );
 }

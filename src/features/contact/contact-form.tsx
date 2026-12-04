@@ -117,7 +117,7 @@ export default function ContactForm({ copy }: { copy: ContactFormCopy }) {
 
   return (
     <form
-      className="mt-8 grid max-w-3xl gap-5"
+      className="grid gap-5"
       onSubmit={handleSubmit}
       aria-describedby="contact-form-status contact-message-help"
     >
