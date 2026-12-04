@@ -10,27 +10,27 @@ function defineProjectAsset(asset: ProjectAsset): ProjectAsset {
 
 export const projectAssets = {
   counterJavaScript: defineProjectAsset({
-    image: "/images/projects/counter-javascript.svg",
+    image: "/images/projects/counter-javascript.webp",
     githubUrl: "https://github.com/dando90/counter",
     demoUrl: "/projects/counter/",
   }),
   bookFinder: defineProjectAsset({
-    image: "/images/projects/book-finder.svg",
+    image: "/images/projects/book-finder.webp",
     githubUrl: "https://github.com/dando90/bookfinder",
     demoUrl: "/projects/bookfinder/",
   }),
   phpRestApi: defineProjectAsset({
-    image: "/images/projects/php-rest-api.svg",
+    image: "/images/projects/php-rest-api.webp",
     githubUrl: "https://github.com/dando90/apirest-php",
     demoUrl: "/projects/apirest-php/demo",
   }),
   reactNyTimesClone: defineProjectAsset({
-    image: "/images/projects/react-ny-times-clone.svg",
+    image: "/images/projects/react-ny-times-clone.webp",
     githubUrl: "https://github.com/dando90/nytimesclone",
     demoUrl: "/projects/nytimesclone/",
   }),
   personalWebsiteV1: defineProjectAsset({
-    image: "/images/projects/personal-website-v1.svg",
+    image: "/images/projects/personal-website-v1.webp",
     githubUrl: "https://github.com/dando90/personal-website-v1",
     demoUrl: "/projects/personal-website-v1/",
   }),
@@ -43,7 +43,7 @@ export const projectAssets = {
     githubUrl: "https://github.com/dando90/drive-sync",
   }),
   hostList: defineProjectAsset({
-    image: "/images/projects/hostlist.svg",
+    image: "/images/projects/hostlist.webp",
     githubUrl: "https://github.com/dando90/hostlist-local",
     demoUrl: "/projects/hostlist-server/",
   }),

@@ -40,13 +40,7 @@ if (inputs.length === 0) {
 
       await sharp(inputPath)
         .rotate()
-        .resize({
-          width,
-          height: Math.round((width * 10) / 16),
-          fit: "cover",
-          position: "attention",
-          withoutEnlargement: true,
-        })
+        .resize({ width, withoutEnlargement: true })
         .webp({ quality: 82, effort: 5 })
         .toFile(outputPath);
 

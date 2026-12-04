@@ -9,9 +9,9 @@ Put one original image per project in this folder, using the matching slug:
 
 PNG, JPEG, WebP and AVIF are supported. The `predev` and `prebuild` npm hooks
 create 480, 800 and 1200 pixel wide WebP variants in
-`public/images/projects/`. The source is cropped to the project's 16:10 image
-frame, rotated according to its metadata, and kept at its original size if it
-is smaller than a requested variant.
+`public/images/projects/`. Each source is rotated according to its metadata
+and resized without cropping or enlargement. Project cards use a 16:9 frame
+and fit the full image inside it.
 
 To switch a card from its SVG placeholder to a processed image, change that
 project's `image` value in `src/lib/project-assets.ts` to

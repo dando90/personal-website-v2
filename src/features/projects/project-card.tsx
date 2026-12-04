@@ -24,7 +24,7 @@ export default function ProjectCard({
     <article
       className={`flex h-full flex-col overflow-hidden rounded-2xl border bg-surface transition-colors ${borderStyle}`}
     >
-      <div className="relative aspect-16/10 w-full overflow-hidden bg-page">
+      <div className="relative aspect-video w-full overflow-hidden bg-page">
         <ProjectImage
           alt={project.imageAlt}
           sizes={imageSizes}

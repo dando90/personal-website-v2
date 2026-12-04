@@ -25,7 +25,7 @@ export default function ProjectImage({
   return (
     <Image
       alt={alt}
-      className="object-cover"
+      className="object-contain"
       fill
       loader={projectImageLoader}
       sizes={sizes}

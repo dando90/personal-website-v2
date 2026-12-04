@@ -14,7 +14,7 @@ export const projectsCopy = {
         {
           "id": "counterJavaScript",
           "title": "Counter JavaScript",
-          "imageAlt": "Placeholder artwork for the Counter JavaScript project",
+          "imageAlt": "Screenshot of the Counter JavaScript project",
           "description": "A small responsive counter with controls generated dynamically in vanilla JavaScript to increment, decrement or reset the value.",
           "tags": [
             "HTML",
@@ -26,7 +26,7 @@ export const projectsCopy = {
         {
           "id": "bookFinder",
           "title": "Book Finder",
-          "imageAlt": "Placeholder artwork for the Book Finder project",
+          "imageAlt": "Screenshot of the Book Finder project",
           "description": "A JavaScript single-page app for finding books by subject, browsing paginated results and opening a fuller description for each title.",
           "tags": [
             "JavaScript",
@@ -38,7 +38,7 @@ export const projectsCopy = {
         {
           "id": "phpRestApi",
           "title": "PHP REST API",
-          "imageAlt": "Placeholder artwork for the PHP REST API project",
+          "imageAlt": "Screenshot of the PHP REST API project",
           "description": "A native PHP and MySQL REST API for managing courses and subjects through a many-to-many data model, with a browser playground for trying CRUD requests.",
           "tags": [
             "PHP 8.4",
@@ -50,7 +50,7 @@ export const projectsCopy = {
         {
           "id": "reactNyTimesClone",
           "title": "React New York Times Clone",
-          "imageAlt": "Placeholder artwork for the React NY Times Clone project",
+          "imageAlt": "Screenshot of the React NY Times Clone project",
           "description": "A React single-page application that fetches New York Times articles through its API and recreates the newspaper’s browsing experience.",
           "tags": [
             "React",
@@ -62,7 +62,7 @@ export const projectsCopy = {
         {
           "id": "personalWebsiteV1",
           "title": "Personal Website v1",
-          "imageAlt": "Placeholder artwork for the first version of my personal website",
+          "imageAlt": "Screenshot of the first version of my personal website",
           "description": "An earlier static, multi-page portfolio introducing my profile, skills and work. It uses locally hosted fonts, SVG assets and a rotating JavaScript introduction.",
           "tags": [
             "HTML5 · CSS3",
@@ -86,7 +86,7 @@ export const projectsCopy = {
         {
           "id": "hostList",
           "title": "HostList",
-          "imageAlt": "Placeholder illustration of HostList, a local-first host directory and analysis tool",
+          "imageAlt": "Screenshot of HostList, a local-first host directory and analysis tool",
           "description": "A local-first host directory that stores profiles captured from a Firefox demo in SQLite and supports explainable deterministic or optional AI-assisted analysis.",
           "tags": [
             "Next.js",
@@ -123,7 +123,7 @@ export const projectsCopy = {
         {
           "id": "counterJavaScript",
           "title": "Counter JavaScript",
-          "imageAlt": "Immagine segnaposto del progetto Counter JavaScript",
+          "imageAlt": "Schermata del progetto Counter JavaScript",
           "description": "Un contatore responsive con controlli creati dinamicamente in JavaScript vanilla per aumentare, diminuire o azzerare il valore.",
           "tags": [
             "HTML",
@@ -135,7 +135,7 @@ export const projectsCopy = {
         {
           "id": "bookFinder",
           "title": "Book Finder",
-          "imageAlt": "Immagine segnaposto del progetto Book Finder",
+          "imageAlt": "Schermata del progetto Book Finder",
           "description": "Una single-page app JavaScript per cercare libri per argomento, consultare risultati paginati e aprire una descrizione più completa di ogni titolo.",
           "tags": [
             "JavaScript",
@@ -147,7 +147,7 @@ export const projectsCopy = {
         {
           "id": "phpRestApi",
           "title": "PHP REST API",
-          "imageAlt": "Immagine segnaposto del progetto PHP REST API",
+          "imageAlt": "Schermata del progetto PHP REST API",
           "description": "Un’API REST in PHP nativo e MySQL per gestire corsi e materie con una relazione molti-a-molti, accompagnata da un playground browser per provare le operazioni CRUD.",
           "tags": [
             "PHP 8.4",
@@ -159,7 +159,7 @@ export const projectsCopy = {
         {
           "id": "reactNyTimesClone",
           "title": "React New York Times Clone",
-          "imageAlt": "Immagine segnaposto del progetto React NY Times Clone",
+          "imageAlt": "Schermata del progetto React NY Times Clone",
           "description": "Una single-page app React che recupera articoli tramite l’API del New York Times e ricrea l’esperienza di navigazione del quotidiano.",
           "tags": [
             "React",
@@ -171,7 +171,7 @@ export const projectsCopy = {
         {
           "id": "personalWebsiteV1",
           "title": "Personal Website v1",
-          "imageAlt": "Immagine segnaposto della prima versione del mio sito personale",
+          "imageAlt": "Schermata della prima versione del mio sito personale",
           "description": "Una precedente versione statica e multipagina del mio portfolio, con profilo, competenze e lavori. Include font ospitati in locale, asset SVG e un’introduzione JavaScript a rotazione.",
           "tags": [
             "HTML5 · CSS3",
@@ -195,7 +195,7 @@ export const projectsCopy = {
         {
           "id": "hostList",
           "title": "HostList",
-          "imageAlt": "Illustrazione segnaposto di HostList, uno strumento locale per consultare e analizzare organizzazioni ospitanti",
+          "imageAlt": "Schermata di HostList, uno strumento locale per consultare e analizzare organizzazioni ospitanti",
           "description": "Una directory locale di organizzazioni ospitanti che salva in SQLite i profili acquisiti da una demo con Firefox e permette di analizzarli con metodi deterministici o AI opzionale.",
           "tags": [
             "Next.js",
@@ -232,7 +232,7 @@ export const projectsCopy = {
         {
           "id": "counterJavaScript",
           "title": "Counter JavaScript",
-          "imageAlt": "Imagen provisional del proyecto Counter JavaScript",
+          "imageAlt": "Captura de pantalla del proyecto Counter JavaScript",
           "description": "Un contador responsive con controles generados dinámicamente en JavaScript vanilla para incrementar, reducir o reiniciar el valor.",
           "tags": [
             "HTML",
@@ -244,7 +244,7 @@ export const projectsCopy = {
         {
           "id": "bookFinder",
           "title": "Book Finder",
-          "imageAlt": "Imagen provisional del proyecto Book Finder",
+          "imageAlt": "Captura de pantalla del proyecto Book Finder",
           "description": "Una aplicación JavaScript de una sola página para buscar libros por tema, recorrer resultados paginados y abrir una descripción más completa de cada título.",
           "tags": [
             "JavaScript",
@@ -256,7 +256,7 @@ export const projectsCopy = {
         {
           "id": "phpRestApi",
           "title": "PHP REST API",
-          "imageAlt": "Imagen provisional del proyecto PHP REST API",
+          "imageAlt": "Captura de pantalla del proyecto PHP REST API",
           "description": "Una API REST con PHP nativo y MySQL para gestionar cursos y asignaturas mediante una relación muchos-a-muchos, con un playground web para probar operaciones CRUD.",
           "tags": [
             "PHP 8.4",
@@ -268,7 +268,7 @@ export const projectsCopy = {
         {
           "id": "reactNyTimesClone",
           "title": "React New York Times Clone",
-          "imageAlt": "Imagen provisional del proyecto React NY Times Clone",
+          "imageAlt": "Captura de pantalla del proyecto React NY Times Clone",
           "description": "Una aplicación React de una sola página que obtiene artículos mediante la API de The New York Times y recrea la experiencia de navegación del periódico.",
           "tags": [
             "React",
@@ -280,7 +280,7 @@ export const projectsCopy = {
         {
           "id": "personalWebsiteV1",
           "title": "Personal Website v1",
-          "imageAlt": "Imagen provisional de la primera versión de mi sitio personal",
+          "imageAlt": "Captura de pantalla de la primera versión de mi sitio personal",
           "description": "Una versión anterior, estática y multipágina de mi portfolio, con perfil, habilidades y trabajos. Incluye fuentes locales, recursos SVG y una introducción JavaScript rotativa.",
           "tags": [
             "HTML5 · CSS3",
@@ -304,7 +304,7 @@ export const projectsCopy = {
         {
           "id": "hostList",
           "title": "HostList",
-          "imageAlt": "Ilustración provisional de HostList, una herramienta local para explorar y analizar organizaciones anfitrionas",
+          "imageAlt": "Captura de pantalla de HostList, una herramienta local para explorar y analizar organizaciones anfitrionas",
           "description": "Un directorio local de organizaciones anfitrionas que guarda en SQLite perfiles capturados desde una demo con Firefox y permite analizarlos con métodos deterministas o IA opcional.",
           "tags": [
             "Next.js",
