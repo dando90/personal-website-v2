@@ -1,13 +1,14 @@
 import type { Locale } from "@/lib/i18n";
 
-export const pageKeys = [
-  "home",
+export const navigationPages = [
   "about",
   "experience",
-  "skills",
   "projects",
+  "skills",
   "contact",
 ] as const;
+
+export const pageKeys = ["home", ...navigationPages] as const;
 
 export type PageKey = (typeof pageKeys)[number];
 

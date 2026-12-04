@@ -15,7 +15,7 @@ export default function AboutPage({ content }: { content: AboutContent }) {
             id="about-title"
             eyebrow={about.eyebrow}
             title={about.title}
-            description={about.description}
+            description={about.paragraphs}
           />
         </div>
         <aside className="rounded-2xl border border-border bg-surface p-6 sm:p-8 md:col-span-2 md:col-start-1 xl:col-span-1 xl:col-start-3 xl:row-start-1">

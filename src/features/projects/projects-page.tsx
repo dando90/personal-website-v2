@@ -1,17 +1,28 @@
 import Link from "next/link";
 import PageSection from "@/components/ui/page-section";
 import SectionHeading from "@/components/ui/section-heading";
-import ArrowMark from "@/components/ui/arrow-mark";
+import LinkIcon from "@/components/ui/link-icon";
 import type { ProjectsContent } from "@/content/types";
 import ProjectCard from "@/features/projects/project-card";
+import type { ProjectId } from "@/lib/project-assets";
 
 const githubUrl = "https://github.com/dando90";
+const featuredIds: readonly ProjectId[] = ["hostList", "driveSync"];
+
+function projectRank(id: ProjectId) {
+  const index = featuredIds.indexOf(id);
+  return index === -1 ? featuredIds.length : index;
+}
 
 export default function ProjectsPage({
   content,
 }: {
   content: ProjectsContent;
 }) {
+  const projects = [...content.projects.items].sort(
+    (first, second) => projectRank(first.id) - projectRank(second.id),
+  );
+
   return (
     <PageSection headingId="projects-title" className="bg-white/55">
       <SectionHeading
@@ -21,11 +32,12 @@ export default function ProjectsPage({
         description={content.projects.description}
       />
       <div className="grid gap-4 md:grid-cols-3 md:gap-5">
-        {content.projects.items.map((project) => (
+        {projects.map((project) => (
           <ProjectCard
             key={project.id}
             project={project}
             content={content.projects}
+            featured={featuredIds.includes(project.id)}
           />
         ))}
       </div>
@@ -36,7 +48,7 @@ export default function ProjectsPage({
         target="_blank"
       >
         {content.projects.github}
-        <ArrowMark />
+        <LinkIcon kind="external" />
       </Link>
     </PageSection>
   );

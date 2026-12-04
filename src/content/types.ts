@@ -36,7 +36,7 @@ export interface HomeContent {
     eyebrow: string;
     title: string;
     description: string;
-    items: readonly { page: Exclude<PageKey, "home">; description: string }[];
+    descriptions: Record<Exclude<PageKey, "home">, string>;
   };
 }
 
@@ -44,7 +44,7 @@ export interface AboutContent {
   about: {
     eyebrow: string;
     title: string;
-    description: string;
+    paragraphs: readonly string[];
     imageAlt: string;
     principlesTitle: string;
     principles: readonly string[];
@@ -82,7 +82,6 @@ export interface ProjectsContent {
     description: string;
     items: readonly {
       id: ProjectId;
-      number: string;
       title: string;
       imageAlt: string;
       description: string;

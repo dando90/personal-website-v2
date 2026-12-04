@@ -7,8 +7,10 @@ export default function SectionHeading({
   id: string;
   eyebrow: string;
   title: string;
-  description?: string;
+  description?: string | readonly string[];
 }) {
+  const paragraphs = typeof description === "string" ? [description] : description;
+
   return (
     <div className="mb-9 max-w-3xl sm:mb-12">
       <p className="mb-3 text-xs font-semibold tracking-[0.16em] text-brand uppercase">
@@ -20,10 +22,12 @@ export default function SectionHeading({
       >
         {title}
       </h1>
-      {description ? (
-        <p className="mt-4 max-w-2xl text-base leading-7 text-secondary sm:text-lg sm:leading-8">
-          {description}
-        </p>
+      {paragraphs?.length ? (
+        <div className="mt-4 max-w-2xl space-y-4 text-base leading-7 text-secondary sm:text-lg sm:leading-8">
+          {paragraphs.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
+        </div>
       ) : null}
     </div>
   );

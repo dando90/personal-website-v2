@@ -24,28 +24,13 @@ export const homeCopy = {
       "eyebrow": "EXPLORE",
       "title": "Explore the portfolio",
       "description": "Learn about my background, experience, skills and projects.",
-      "items": [
-        {
-          "page": "about",
-          "description": "My engineering background and approach to software."
-        },
-        {
-          "page": "experience",
-          "description": "Selected work across software development and industrial systems."
-        },
-        {
-          "page": "skills",
-          "description": "Technologies and areas I work with and continue to develop."
-        },
-        {
-          "page": "projects",
-          "description": "A selection of practical software projects."
-        },
-        {
-          "page": "contact",
-          "description": "Ways to connect and discuss a project."
-        }
-      ]
+      "descriptions": {
+        "about": "My engineering background and approach to software.",
+        "experience": "Selected work across software development and industrial systems.",
+        "skills": "Technologies and areas I work with and continue to develop.",
+        "projects": "A selection of practical software projects.",
+        "contact": "Ways to connect and discuss a project."
+      }
     }
   },
   "it": {
@@ -70,28 +55,13 @@ export const homeCopy = {
       "eyebrow": "ESPLORA",
       "title": "Esplora il portfolio",
       "description": "Scopri il mio percorso, le esperienze, le competenze e i progetti.",
-      "items": [
-        {
-          "page": "about",
-          "description": "La mia formazione ingegneristica e il mio approccio al software."
-        },
-        {
-          "page": "experience",
-          "description": "Esperienze tra sviluppo software e sistemi industriali."
-        },
-        {
-          "page": "skills",
-          "description": "Tecnologie e aree di competenza che continuo ad approfondire."
-        },
-        {
-          "page": "projects",
-          "description": "Una selezione di progetti software concreti."
-        },
-        {
-          "page": "contact",
-          "description": "I canali per entrare in contatto e parlare di un progetto."
-        }
-      ]
+      "descriptions": {
+        "about": "La mia formazione ingegneristica e il mio approccio al software.",
+        "experience": "Esperienze tra sviluppo software e sistemi industriali.",
+        "skills": "Tecnologie e aree di competenza che continuo ad approfondire.",
+        "projects": "Una selezione di progetti software concreti.",
+        "contact": "I canali per entrare in contatto e parlare di un progetto."
+      }
     }
   },
   "es": {
@@ -116,28 +86,13 @@ export const homeCopy = {
       "eyebrow": "EXPLORA",
       "title": "Explora el portfolio",
       "description": "Conoce mi trayectoria, experiencia, habilidades y proyectos.",
-      "items": [
-        {
-          "page": "about",
-          "description": "Mi formación en ingeniería y mi enfoque del software."
-        },
-        {
-          "page": "experience",
-          "description": "Experiencia en desarrollo de software y sistemas industriales."
-        },
-        {
-          "page": "skills",
-          "description": "Tecnologías y áreas que utilizo y sigo desarrollando."
-        },
-        {
-          "page": "projects",
-          "description": "Una selección de proyectos de software prácticos."
-        },
-        {
-          "page": "contact",
-          "description": "Formas de conectar y hablar sobre un proyecto."
-        }
-      ]
+      "descriptions": {
+        "about": "Mi formación en ingeniería y mi enfoque del software.",
+        "experience": "Experiencia en desarrollo de software y sistemas industriales.",
+        "skills": "Tecnologías y áreas que utilizo y sigo desarrollando.",
+        "projects": "Una selección de proyectos de software prácticos.",
+        "contact": "Formas de conectar y hablar sobre un proyecto."
+      }
     }
   }
 } as const satisfies Record<Locale, HomeContent>;

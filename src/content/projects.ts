@@ -13,7 +13,6 @@ export const projectsCopy = {
       "items": [
         {
           "id": "counterJavaScript",
-          "number": "01",
           "title": "Counter JavaScript",
           "imageAlt": "Placeholder artwork for the Counter JavaScript project",
           "description": "A small responsive counter with controls generated dynamically in vanilla JavaScript to increment, decrement or reset the value.",
@@ -26,7 +25,6 @@ export const projectsCopy = {
         },
         {
           "id": "bookFinder",
-          "number": "02",
           "title": "Book Finder",
           "imageAlt": "Placeholder artwork for the Book Finder project",
           "description": "A JavaScript single-page app for finding books by subject, browsing paginated results and opening a fuller description for each title.",
@@ -39,7 +37,6 @@ export const projectsCopy = {
         },
         {
           "id": "phpRestApi",
-          "number": "03",
           "title": "PHP REST API",
           "imageAlt": "Placeholder artwork for the PHP REST API project",
           "description": "A native PHP and MySQL REST API for managing courses and subjects through a many-to-many data model, with a browser playground for trying CRUD requests.",
@@ -52,7 +49,6 @@ export const projectsCopy = {
         },
         {
           "id": "reactNyTimesClone",
-          "number": "04",
           "title": "React New York Times Clone",
           "imageAlt": "Placeholder artwork for the React NY Times Clone project",
           "description": "A React single-page application that fetches New York Times articles through its API and recreates the newspaper’s browsing experience.",
@@ -65,7 +61,6 @@ export const projectsCopy = {
         },
         {
           "id": "personalWebsiteV1",
-          "number": "05",
           "title": "Personal Website v1",
           "imageAlt": "Placeholder artwork for the first version of my personal website",
           "description": "An earlier static, multi-page portfolio introducing my profile, skills and work. It uses locally hosted fonts, SVG assets and a rotating JavaScript introduction.",
@@ -78,7 +73,6 @@ export const projectsCopy = {
         },
         {
           "id": "personalWebsiteV2",
-          "number": "06",
           "title": "Personal Website v2",
           "imageAlt": "Placeholder artwork for the source code of my current personal website",
           "description": "The source of this multilingual portfolio, built with the Next.js App Router, TypeScript and Tailwind CSS 4, then exported as static pages in English, Italian and Spanish.",
@@ -91,7 +85,6 @@ export const projectsCopy = {
         },
         {
           "id": "hostList",
-          "number": "07",
           "title": "HostList",
           "imageAlt": "Placeholder illustration of HostList, a local-first host directory and analysis tool",
           "description": "A local-first host directory that stores profiles captured from a Firefox demo in SQLite and supports explainable deterministic or optional AI-assisted analysis.",
@@ -104,7 +97,6 @@ export const projectsCopy = {
         },
         {
           "id": "driveSync",
-          "number": "08",
           "title": "DriveSync",
           "imageAlt": "Illustration of a phone and cloud connected by synchronization arrows",
           "description": "An experimental Flutter app for syncing Android folders with Google Drive, with folder selection, sync previews and manual uploads.",
@@ -130,7 +122,6 @@ export const projectsCopy = {
       "items": [
         {
           "id": "counterJavaScript",
-          "number": "01",
           "title": "Counter JavaScript",
           "imageAlt": "Immagine segnaposto del progetto Counter JavaScript",
           "description": "Un contatore responsive con controlli creati dinamicamente in JavaScript vanilla per aumentare, diminuire o azzerare il valore.",
@@ -143,7 +134,6 @@ export const projectsCopy = {
         },
         {
           "id": "bookFinder",
-          "number": "02",
           "title": "Book Finder",
           "imageAlt": "Immagine segnaposto del progetto Book Finder",
           "description": "Una single-page app JavaScript per cercare libri per argomento, consultare risultati paginati e aprire una descrizione più completa di ogni titolo.",
@@ -156,7 +146,6 @@ export const projectsCopy = {
         },
         {
           "id": "phpRestApi",
-          "number": "03",
           "title": "PHP REST API",
           "imageAlt": "Immagine segnaposto del progetto PHP REST API",
           "description": "Un’API REST in PHP nativo e MySQL per gestire corsi e materie con una relazione molti-a-molti, accompagnata da un playground browser per provare le operazioni CRUD.",
@@ -169,7 +158,6 @@ export const projectsCopy = {
         },
         {
           "id": "reactNyTimesClone",
-          "number": "04",
           "title": "React New York Times Clone",
           "imageAlt": "Immagine segnaposto del progetto React NY Times Clone",
           "description": "Una single-page app React che recupera articoli tramite l’API del New York Times e ricrea l’esperienza di navigazione del quotidiano.",
@@ -182,7 +170,6 @@ export const projectsCopy = {
         },
         {
           "id": "personalWebsiteV1",
-          "number": "05",
           "title": "Personal Website v1",
           "imageAlt": "Immagine segnaposto della prima versione del mio sito personale",
           "description": "Una precedente versione statica e multipagina del mio portfolio, con profilo, competenze e lavori. Include font ospitati in locale, asset SVG e un’introduzione JavaScript a rotazione.",
@@ -195,7 +182,6 @@ export const projectsCopy = {
         },
         {
           "id": "personalWebsiteV2",
-          "number": "06",
           "title": "Personal Website v2",
           "imageAlt": "Immagine segnaposto del codice sorgente del mio sito personale attuale",
           "description": "Il codice sorgente di questo portfolio multilingue, sviluppato con Next.js App Router, TypeScript e Tailwind CSS 4 ed esportato come pagine statiche in inglese, italiano e spagnolo.",
@@ -208,7 +194,6 @@ export const projectsCopy = {
         },
         {
           "id": "hostList",
-          "number": "07",
           "title": "HostList",
           "imageAlt": "Illustrazione segnaposto di HostList, uno strumento locale per consultare e analizzare organizzazioni ospitanti",
           "description": "Una directory locale di organizzazioni ospitanti che salva in SQLite i profili acquisiti da una demo con Firefox e permette di analizzarli con metodi deterministici o AI opzionale.",
@@ -221,7 +206,6 @@ export const projectsCopy = {
         },
         {
           "id": "driveSync",
-          "number": "08",
           "title": "DriveSync",
           "imageAlt": "Illustrazione di un telefono e un cloud collegati da frecce di sincronizzazione",
           "description": "Applicazione Flutter sperimentale per sincronizzare cartelle Android con Google Drive, con selezione delle cartelle, anteprima e caricamenti manuali.",
@@ -247,7 +231,6 @@ export const projectsCopy = {
       "items": [
         {
           "id": "counterJavaScript",
-          "number": "01",
           "title": "Counter JavaScript",
           "imageAlt": "Imagen provisional del proyecto Counter JavaScript",
           "description": "Un contador responsive con controles generados dinámicamente en JavaScript vanilla para incrementar, reducir o reiniciar el valor.",
@@ -260,7 +243,6 @@ export const projectsCopy = {
         },
         {
           "id": "bookFinder",
-          "number": "02",
           "title": "Book Finder",
           "imageAlt": "Imagen provisional del proyecto Book Finder",
           "description": "Una aplicación JavaScript de una sola página para buscar libros por tema, recorrer resultados paginados y abrir una descripción más completa de cada título.",
@@ -273,7 +255,6 @@ export const projectsCopy = {
         },
         {
           "id": "phpRestApi",
-          "number": "03",
           "title": "PHP REST API",
           "imageAlt": "Imagen provisional del proyecto PHP REST API",
           "description": "Una API REST con PHP nativo y MySQL para gestionar cursos y asignaturas mediante una relación muchos-a-muchos, con un playground web para probar operaciones CRUD.",
@@ -286,7 +267,6 @@ export const projectsCopy = {
         },
         {
           "id": "reactNyTimesClone",
-          "number": "04",
           "title": "React New York Times Clone",
           "imageAlt": "Imagen provisional del proyecto React NY Times Clone",
           "description": "Una aplicación React de una sola página que obtiene artículos mediante la API de The New York Times y recrea la experiencia de navegación del periódico.",
@@ -299,7 +279,6 @@ export const projectsCopy = {
         },
         {
           "id": "personalWebsiteV1",
-          "number": "05",
           "title": "Personal Website v1",
           "imageAlt": "Imagen provisional de la primera versión de mi sitio personal",
           "description": "Una versión anterior, estática y multipágina de mi portfolio, con perfil, habilidades y trabajos. Incluye fuentes locales, recursos SVG y una introducción JavaScript rotativa.",
@@ -312,7 +291,6 @@ export const projectsCopy = {
         },
         {
           "id": "personalWebsiteV2",
-          "number": "06",
           "title": "Personal Website v2",
           "imageAlt": "Imagen provisional del código fuente de mi sitio personal actual",
           "description": "El código de este portfolio multilingüe, desarrollado con Next.js App Router, TypeScript y Tailwind CSS 4 y exportado como páginas estáticas en inglés, italiano y español.",
@@ -325,7 +303,6 @@ export const projectsCopy = {
         },
         {
           "id": "hostList",
-          "number": "07",
           "title": "HostList",
           "imageAlt": "Ilustración provisional de HostList, una herramienta local para explorar y analizar organizaciones anfitrionas",
           "description": "Un directorio local de organizaciones anfitrionas que guarda en SQLite perfiles capturados desde una demo con Firefox y permite analizarlos con métodos deterministas o IA opcional.",
@@ -338,7 +315,6 @@ export const projectsCopy = {
         },
         {
           "id": "driveSync",
-          "number": "08",
           "title": "DriveSync",
           "imageAlt": "Ilustración de un teléfono y una nube conectados por flechas de sincronización",
           "description": "Una app Flutter experimental para sincronizar carpetas Android con Google Drive, con selección de carpetas, vista previa y cargas manuales.",

@@ -1,19 +1,19 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
-import ArrowMark from "@/components/ui/arrow-mark";
+import LinkIcon from "@/components/ui/link-icon";
 
 export default function ButtonLink({
   href,
   variant,
   children,
   external = false,
-  arrow = false,
+  showIcon = false,
 }: {
   href: string;
   variant: "primary" | "dark-outline" | "outline";
   children: ReactNode;
   external?: boolean;
-  arrow?: boolean;
+  showIcon?: boolean;
 }) {
   const styles = {
     primary: "bg-brand text-white hover:bg-brand-hover",
@@ -22,11 +22,11 @@ export default function ButtonLink({
     outline:
       "border border-border text-ink hover:border-brand/50 hover:bg-brand-soft",
   };
-  const className = `inline-flex min-h-11 items-center justify-center rounded-lg px-4 py-2.5 text-sm font-semibold transition-colors ${styles[variant]}${arrow ? " group" : ""}`;
+  const className = `inline-flex min-h-11 items-center justify-center rounded-lg px-4 py-2.5 text-sm font-semibold transition-colors ${styles[variant]}`;
   const linkContent = (
     <>
       {children}
-      {arrow ? <ArrowMark /> : null}
+      {showIcon ? <LinkIcon kind={external ? "external" : "internal"} /> : null}
     </>
   );
 

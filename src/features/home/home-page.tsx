@@ -1,17 +1,9 @@
 import Link from "next/link";
 import type { CommonContent, HomeContent } from "@/content/types";
 import type { Locale } from "@/lib/i18n";
-import { localizedPath, type PageKey } from "@/lib/routes";
-import ArrowMark from "@/components/ui/arrow-mark";
+import { localizedPath, navigationPages, type PageKey } from "@/lib/routes";
+import LinkIcon from "@/components/ui/link-icon";
 import ButtonLink from "@/components/ui/button-link";
-
-const pageLabels = {
-  about: "about",
-  experience: "experience",
-  skills: "skills",
-  projects: "projects",
-  contact: "contact",
-} as const satisfies Record<Exclude<PageKey, "home">, keyof CommonContent["nav"]>;
 
 export default function HomePage({
   locale,
@@ -46,7 +38,7 @@ export default function HomePage({
             <ButtonLink
               href={localizedPath(locale, "projects")}
               variant="primary"
-              arrow
+              showIcon
             >
               {home.hero.projects}
             </ButtonLink>
@@ -96,13 +88,13 @@ export default function HomePage({
             {home.explore.description}
           </p>
           <ul className="mt-9 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {home.explore.items.map((item) => (
-              <li key={item.page}>
+            {navigationPages.map((page) => (
+              <li key={page}>
                 <OverviewCard
                   locale={locale}
-                  page={item.page}
-                  label={common.nav[pageLabels[item.page]]}
-                  description={item.description}
+                  page={page}
+                  label={common.nav[page]}
+                  description={home.explore.descriptions[page]}
                 />
               </li>
             ))}
@@ -131,7 +123,7 @@ function OverviewCard({
     >
       <span className="flex items-center justify-between gap-4 text-lg font-semibold tracking-tight text-ink">
         {label}
-        <ArrowMark />
+        <LinkIcon kind="internal" />
       </span>
       <span className="mt-3 block text-sm leading-6 text-secondary sm:text-base sm:leading-7">
         {description}

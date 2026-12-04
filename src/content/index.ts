@@ -31,7 +31,7 @@ export function getPageMetadata(locale: Locale, page: PageKey) {
     case "about":
       return {
         title: content.about.about.title,
-        description: content.about.about.description,
+        description: content.about.about.paragraphs.join(" "),
       };
     case "experience":
       return {
