@@ -8,15 +8,15 @@ export default function AboutPage({ content }: { content: AboutContent }) {
 
   return (
     <PageSection headingId="about-title">
-      <div className="grid gap-x-8 gap-y-8 md:grid-cols-[13rem_minmax(0,1fr)] xl:grid-cols-[15rem_minmax(0,1fr)_18rem] xl:items-center">
-        <ProfileImage alt={about.imageAlt} />
-        <div>
-          <SectionHeading
-            id="about-title"
-            eyebrow={about.eyebrow}
-            title={about.title}
-            description={about.paragraphs}
-          />
+      <SectionHeading id="about-title" eyebrow={about.eyebrow} title={about.title} />
+      <div className="grid gap-x-8 gap-y-6 md:grid-cols-[13rem_minmax(0,1fr)] md:gap-y-8 xl:grid-cols-[15rem_minmax(0,1fr)_18rem] xl:items-center">
+        <div className="max-md:mx-auto max-md:w-45 max-md:max-w-full max-md:[&>div]:w-full md:contents">
+          <ProfileImage alt={about.imageAlt} />
+        </div>
+        <div className="space-y-4 text-base leading-7 text-secondary sm:text-lg sm:leading-8 md:max-w-2xl">
+          {about.paragraphs.map((paragraph) => (
+            <p key={paragraph}>{paragraph}</p>
+          ))}
         </div>
         <aside className="rounded-2xl border border-border bg-surface p-6 sm:p-8 md:col-span-2 md:col-start-1 xl:col-span-1 xl:col-start-3 xl:row-start-1">
           <h2 className="text-lg font-semibold tracking-tight text-ink">
