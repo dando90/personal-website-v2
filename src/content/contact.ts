@@ -6,7 +6,7 @@ export const contactCopy = {
     "contact": {
       "eyebrow": "CONTACT",
       "title": "Let’s build useful software with a clear purpose.",
-      "description": "I’m looking to grow as a software developer in an innovative, international technology environment, contributing to practical products and exploring applied AI.",
+      "description": "Do you have a software project, a process to simplify, or an idea to explore with AI? Get in touch. I’d like to understand the problem and work through a practical solution together.",
       "form": {
         "name": "Name",
         "nameOptional": "Optional",
@@ -30,7 +30,7 @@ export const contactCopy = {
     "contact": {
       "eyebrow": "CONTATTI",
       "title": "Costruiamo software utile, con uno scopo chiaro.",
-      "description": "Voglio crescere come sviluppatore software in un contesto tecnologico innovativo e internazionale, contribuendo a prodotti concreti e approfondendo l’AI applicata.",
+      "description": "Hai un progetto software, un processo da semplificare o un’idea da esplorare con l’IA? Scrivimi: mi interessa capire il problema e ragionare insieme su una soluzione concreta.",
       "form": {
         "name": "Nome",
         "nameOptional": "Facoltativo",
@@ -54,7 +54,7 @@ export const contactCopy = {
     "contact": {
       "eyebrow": "CONTACTO",
       "title": "Construyamos software útil y con un propósito claro.",
-      "description": "Busco crecer como desarrollador de software en un entorno tecnológico innovador e internacional, contribuyendo a productos prácticos y profundizando en la IA aplicada.",
+      "description": "¿Tienes un proyecto de software, un proceso que simplificar o una idea que explorar con la IA? Escríbeme. Me interesa entender el problema y pensar juntos en una solución concreta.",
       "form": {
         "name": "Nombre",
         "nameOptional": "Opcional",
