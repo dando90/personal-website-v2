@@ -15,7 +15,7 @@ export default function ProfileImage({ alt }: { alt: string }) {
         className="object-cover object-[center_35%]"
         fill
         loader={profileImageLoader}
-        priority={false}
+        loading="eager"
         sizes="(min-width: 1024px) 18rem, (min-width: 640px) 24rem, calc(100vw - 2.5rem)"
         src="/images/profile/stefano-chiabrando.webp"
       />
