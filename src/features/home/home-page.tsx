@@ -16,7 +16,7 @@ export default function HomePage({
 }) {
   return (
     <>
-      <div className="mx-auto max-w-7xl px-4 sm:px-8">
+      <div className="mx-auto max-w-7xl px-4 pt-6 sm:px-8 sm:pt-8">
         <section
           aria-labelledby="hero-title"
           className="overflow-hidden rounded-3xl bg-hero px-6 py-12 text-hero-ink sm:rounded-4xl sm:px-10 sm:py-16 lg:px-16 lg:py-20"

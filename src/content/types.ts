@@ -13,6 +13,8 @@ export interface CommonContent {
     skills: string;
     contact: string;
     language: string;
+    openMenu: string;
+    closeMenu: string;
   };
   footer: {
     tagline: string;

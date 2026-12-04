@@ -50,11 +50,19 @@ export function LocaleSelect({
   }
 
   return (
-    <label className="flex items-center gap-2 text-sm font-medium text-secondary">
-      <span className="sr-only">{label}</span>
+    <label className="relative flex min-h-11 items-center gap-1.5 rounded-lg border border-border bg-surface px-2 text-sm font-medium text-ink transition-colors hover:border-brand focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-focus sm:gap-2 sm:px-3">
+      <svg aria-hidden="true" focusable="false" className="size-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <circle cx="12" cy="12" r="10" />
+        <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z" />
+      </svg>
+      <span aria-hidden="true" className="uppercase sm:hidden">{locale}</span>
+      <span aria-hidden="true" className="hidden sm:inline">{localeNames[locale]}</span>
+      <svg aria-hidden="true" focusable="false" className="size-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+        <path d="m6 9 6 6 6-6" />
+      </svg>
       <select
         aria-label={label}
-        className="rounded-lg border border-border bg-surface px-3 py-2 text-sm text-ink transition-colors hover:border-brand focus-visible:outline-offset-2"
+        className="absolute inset-0 size-full cursor-pointer opacity-0"
         value={locale}
         onChange={changeLocale}
       >

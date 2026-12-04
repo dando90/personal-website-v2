@@ -10,7 +10,9 @@ export const commonCopy = {
       "projects": "Projects",
       "skills": "Skills",
       "contact": "Contact",
-      "language": "Language"
+      "language": "Language",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu"
     },
     "footer": {
       "tagline": "Software development · Web · AI",
@@ -26,7 +28,9 @@ export const commonCopy = {
       "projects": "Progetti",
       "skills": "Competenze",
       "contact": "Contatti",
-      "language": "Lingua"
+      "language": "Lingua",
+      "openMenu": "Apri menu",
+      "closeMenu": "Chiudi menu"
     },
     "footer": {
       "tagline": "Sviluppo software · Web · AI",
@@ -42,7 +46,9 @@ export const commonCopy = {
       "projects": "Proyectos",
       "skills": "Habilidades",
       "contact": "Contacto",
-      "language": "Idioma"
+      "language": "Idioma",
+      "openMenu": "Abrir menú",
+      "closeMenu": "Cerrar menú"
     },
     "footer": {
       "tagline": "Desarrollo de software · Web · IA",
