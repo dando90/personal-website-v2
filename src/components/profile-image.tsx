@@ -2,9 +2,9 @@
 
 import Image, { type ImageLoader } from "next/image";
 
-const profileImageLoader: ImageLoader = ({ width }) => {
+const profileImageLoader: ImageLoader = ({ src, width }) => {
   const variant = width <= 480 ? 480 : 800;
-  return `/images/profile/stefano-chiabrando-${variant}.webp`;
+  return src.replace(/\.webp$/, `-${variant}.webp`);
 };
 
 export default function ProfileImage({ alt }: { alt: string }) {
@@ -17,7 +17,7 @@ export default function ProfileImage({ alt }: { alt: string }) {
         loader={profileImageLoader}
         priority={false}
         sizes="(min-width: 1024px) 18rem, (min-width: 640px) 24rem, calc(100vw - 2.5rem)"
-        src="/images/profile/stefano-chiabrando-480.webp"
+        src="/images/profile/stefano-chiabrando.webp"
       />
     </div>
   );

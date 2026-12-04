@@ -17,7 +17,7 @@ export default async function LocaleLayout({
   if (!isLocale(lang)) notFound();
 
   return (
-    <html lang={lang} className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
+    <html lang={lang} data-scroll-behavior="smooth" className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
       <body className="flex min-h-screen flex-col">{children}</body>
     </html>
   );
