@@ -62,6 +62,7 @@ The deploy uploads the `out/` export and stores `.ftp-deploy-sync-state.json` in
 - `projects/`: independent web projects uploaded separately.
 - `workspace/`: private PHP workspace.
 - `private/`: private PHP configuration and support files.
+- `.htaccess` files at any level: Apache rules maintained separately on the host.
 - `googlea7c98e5a36e23ffe.html`: Google verification file.
 
 The first deploy does not know which files were uploaded manually before the action was configured. It cannot safely remove obsolete Next.js files from those earlier uploads; inspect them and remove them manually if desired. The dry run cannot prevent an unrelated remote file from being overwritten if it has the same path as an exported file. Identify any other manually maintained paths and add them to the workflow exclusions before enabling deployment.
@@ -69,6 +70,44 @@ The first deploy does not know which files were uploaded manually before the act
 The workflow uses explicit FTPS. If the provider does not support it, check with the hosting provider before changing the workflow to use unencrypted FTP.
 
 The contact form sends requests to `/api/contact.php`. In production, the hosting provider must support PHP 8.4, sessions, and email delivery. The Next.js development server does not execute PHP.
+
+### Localized Apache error page
+
+The export contains `en/404/index.html`, `it/404/index.html` and `es/404/index.html`.
+To preview over Apache, serve `out/` as the document root with directory overrides
+permitted for `ErrorDocument` (the `FileInfo` override class).
+
+On TopHost, upload the static export first. Back up any existing Apache files
+and merge the following directives into the indicated `.htaccess` files under the
+site's document root. Create a file only if it does not exist. Replace only an
+existing `ErrorDocument 404` directive in the same scope and preserve other rules.
+
+| Apache file | Directive |
+| --- | --- |
+| `.htaccess` | `ErrorDocument 404 /en/404/index.html` |
+| `it/.htaccess` | `ErrorDocument 404 /it/404/index.html` |
+| `es/.htaccess` | `ErrorDocument 404 /es/404/index.html` |
+
+After deployment, run these checks against the canonical HTTPS host. On Windows,
+use `curl.exe` if `curl` is a PowerShell alias.
+
+```sh
+curl -sSI https://www.stefanochiabrando.com/it/projects/
+curl -sSI https://www.stefanochiabrando.com/projects/counter/
+curl -sSI https://www.stefanochiabrando.com/images/projects/hostlist-480.webp
+curl -sS -i https://www.stefanochiabrando.com/it/progetti-inesistente/
+curl -sS -i https://www.stefanochiabrando.com/it/progetti-inesistente/livello/
+curl -sS -i https://www.stefanochiabrando.com/en/missing/
+curl -sS -i https://www.stefanochiabrando.com/es/no-existe/
+curl -sS -i https://www.stefanochiabrando.com/url-inesistente/
+```
+
+The first three URLs should return `200`. The remaining URLs should return `404`
+without a `Location` header and display the matching language, using English
+for an unprefixed URL. On a narrow viewport, open the nested URL, change the
+language, and check that the address stays the same and that the menu and both
+calls to action point to the selected language. Check the mobile menu and
+keyboard focus, then reload to confirm that the original URL's language returns.
 
 ## Project structure
 

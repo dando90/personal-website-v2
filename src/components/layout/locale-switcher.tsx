@@ -21,9 +21,7 @@ export default function LocaleSwitcher({
 }) {
   const router = useRouter();
 
-  function changeLocale(event: ChangeEvent<HTMLSelectElement>) {
-    const nextLocale = event.currentTarget.value as Locale;
-
+  function changeLocale(nextLocale: Locale) {
     try {
       window.localStorage.setItem(localePreferenceKey, nextLocale);
     } catch {
@@ -32,6 +30,23 @@ export default function LocaleSwitcher({
 
     document.documentElement.lang = nextLocale;
     router.push(localizedPath(nextLocale, page));
+  }
+
+  return <LocaleSelect locale={locale} label={label} onChange={changeLocale} />;
+}
+
+export function LocaleSelect({
+  locale,
+  label,
+  onChange,
+}: {
+  locale: Locale;
+  label: string;
+  onChange: (locale: Locale) => void;
+}) {
+  function changeLocale(event: ChangeEvent<HTMLSelectElement>) {
+    const nextLocale = locales.find((value) => value === event.currentTarget.value);
+    if (nextLocale) onChange(nextLocale);
   }
 
   return (

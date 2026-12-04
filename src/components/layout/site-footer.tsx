@@ -36,10 +36,13 @@ const socialLinks: {
 
 export default function SiteFooter({
   content,
+  nativeAnchor = false,
 }: {
   content: CommonContent["footer"];
+  nativeAnchor?: boolean;
 }) {
   const currentYear = new Date().getFullYear();
+  const TopLink = nativeAnchor ? "a" : Link;
 
   return (
     <footer className="mx-auto flex w-full max-w-7xl flex-wrap items-end gap-4 px-5 pb-7 sm:px-8">
@@ -67,12 +70,12 @@ export default function SiteFooter({
             </a>
           ))}
         </nav>
-        <Link
+        <TopLink
           className="rounded-sm font-medium transition-colors hover:text-brand"
           href="#top"
         >
           {content.backToTop} ↑
-        </Link>
+        </TopLink>
       </div>
     </footer>
   );

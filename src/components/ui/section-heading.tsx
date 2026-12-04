@@ -1,3 +1,5 @@
+import type { ReactNode } from "react";
+
 export default function SectionHeading({
   id,
   eyebrow,
@@ -5,7 +7,7 @@ export default function SectionHeading({
   description,
 }: {
   id: string;
-  eyebrow: string;
+  eyebrow: ReactNode;
   title: string;
   description?: string | readonly string[];
 }) {

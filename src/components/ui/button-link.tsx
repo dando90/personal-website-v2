@@ -8,12 +8,14 @@ export default function ButtonLink({
   children,
   external = false,
   showIcon = false,
+  nativeAnchor = false,
 }: {
   href: string;
   variant: "primary" | "dark-outline" | "outline";
   children: ReactNode;
   external?: boolean;
   showIcon?: boolean;
+  nativeAnchor?: boolean;
 }) {
   const styles = {
     primary: "bg-brand text-white hover:bg-brand-hover",
@@ -38,9 +40,10 @@ export default function ButtonLink({
     );
   }
 
+  const NavigationLink = nativeAnchor ? "a" : Link;
   return (
-    <Link className={className} href={href}>
+    <NavigationLink className={className} href={href}>
       {linkContent}
-    </Link>
+    </NavigationLink>
   );
 }
