@@ -9,6 +9,10 @@ function defineProjectAsset(asset: ProjectAsset): ProjectAsset {
 }
 
 export const projectAssets = {
+  imapMailMcp: defineProjectAsset({
+    image: "/images/projects/imap-mail-mcp.svg",
+    githubUrl: "https://github.com/dando90/imap-mail-mcp",
+  }),
   counterJavaScript: defineProjectAsset({
     image: "/images/projects/counter-javascript.webp",
     githubUrl: "https://github.com/dando90/counter",
@@ -35,7 +39,7 @@ export const projectAssets = {
     demoUrl: "/projects/personal-website-v1/",
   }),
   personalWebsiteV2: defineProjectAsset({
-    image: "/images/projects/personal-website-v2.svg",
+    image: "/images/projects/personal-website-v2.webp",
     githubUrl: "https://github.com/dando90/personal-website-v2",
   }),
   driveSync: defineProjectAsset({

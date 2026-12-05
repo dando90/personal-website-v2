@@ -12,6 +12,13 @@ export const projectsCopy = {
       "description": "A snapshot of the problems and technologies I’m focusing on. More detailed project case studies will be added as they are ready.",
       "items": [
         {
+          "id": "imapMailMcp",
+          "title": "IMAP Mail MCP",
+          "imageAlt": "Diagram linking ChatGPT or Codex to an IMAP mailbox through MCP and PHP",
+          "description": "Search and read IMAP email from ChatGPT or Codex with read-only access. An MCP server on a private ChatGPT Site connects to a PHP bridge on shared hosting, with no email forwarding or Node.js required on the host.",
+          "tags": ["MCP", "PHP", "IMAP", "JavaScript"]
+        },
+        {
           "id": "counterJavaScript",
           "title": "Counter JavaScript",
           "imageAlt": "Screenshot of the Counter JavaScript project",
@@ -74,7 +81,7 @@ export const projectsCopy = {
         {
           "id": "personalWebsiteV2",
           "title": "Personal Website v2",
-          "imageAlt": "Placeholder artwork for the source code of my current personal website",
+          "imageAlt": "Screenshot of the home page of the second version of my personal website",
           "description": "The source of this multilingual portfolio, built with the Next.js App Router, TypeScript and Tailwind CSS 4, then exported as static pages in English, Italian and Spanish.",
           "tags": [
             "Next.js App Router",
@@ -120,6 +127,13 @@ export const projectsCopy = {
       "title": "Dai sistemi intelligenti a prodotti utili.",
       "description": "Una panoramica dei problemi e delle tecnologie su cui mi sto concentrando. Aggiungerò casi studio più dettagliati man mano che saranno pronti.",
       "items": [
+        {
+          "id": "imapMailMcp",
+          "title": "IMAP Mail MCP",
+          "imageAlt": "Schema del collegamento tra ChatGPT o Codex e una casella IMAP tramite MCP e PHP",
+          "description": "Cerca e leggi le email IMAP da ChatGPT o Codex in sola lettura. Un server MCP su ChatGPT Sites privato comunica con un bridge PHP su hosting condiviso, senza inoltro delle email né Node.js sull’hosting.",
+          "tags": ["MCP", "PHP", "IMAP", "JavaScript"]
+        },
         {
           "id": "counterJavaScript",
           "title": "Counter JavaScript",
@@ -183,7 +197,7 @@ export const projectsCopy = {
         {
           "id": "personalWebsiteV2",
           "title": "Personal Website v2",
-          "imageAlt": "Immagine segnaposto del codice sorgente del mio sito personale attuale",
+          "imageAlt": "Schermata della home della seconda versione del mio sito personale",
           "description": "Il codice sorgente di questo portfolio multilingue, sviluppato con Next.js App Router, TypeScript e Tailwind CSS 4 ed esportato come pagine statiche in inglese, italiano e spagnolo.",
           "tags": [
             "Next.js App Router",
@@ -229,6 +243,13 @@ export const projectsCopy = {
       "title": "De los sistemas inteligentes a productos útiles.",
       "description": "Una muestra de los problemas y tecnologías en los que me estoy enfocando. Añadiré casos de estudio más detallados cuando estén listos.",
       "items": [
+        {
+          "id": "imapMailMcp",
+          "title": "IMAP Mail MCP",
+          "imageAlt": "Diagrama de conexión entre ChatGPT o Codex y un buzón IMAP mediante MCP y PHP",
+          "description": "Busca y lee correos IMAP desde ChatGPT o Codex en modo de solo lectura. Un servidor MCP en un sitio privado de ChatGPT se conecta a un puente PHP en un alojamiento compartido, sin reenviar correos ni instalar Node.js en el alojamiento.",
+          "tags": ["MCP", "PHP", "IMAP", "JavaScript"]
+        },
         {
           "id": "counterJavaScript",
           "title": "Counter JavaScript",
@@ -292,7 +313,7 @@ export const projectsCopy = {
         {
           "id": "personalWebsiteV2",
           "title": "Personal Website v2",
-          "imageAlt": "Imagen provisional del código fuente de mi sitio personal actual",
+          "imageAlt": "Captura de la página de inicio de la segunda versión de mi sitio personal",
           "description": "El código de este portfolio multilingüe, desarrollado con Next.js App Router, TypeScript y Tailwind CSS 4 y exportado como páginas estáticas en inglés, italiano y español.",
           "tags": [
             "Next.js App Router",

@@ -8,10 +8,21 @@ import type { ProjectId } from "@/lib/project-assets";
 
 const githubUrl = "https://github.com/dando90";
 const featuredIds: readonly ProjectId[] = ["hostList", "driveSync"];
+const projectOrder: readonly ProjectId[] = [
+  "imapMailMcp",
+  "hostList",
+  "driveSync",
+  "phpRestApi",
+  "personalWebsiteV2",
+  "reactNyTimesClone",
+  "bookFinder",
+  "personalWebsiteV1",
+  "counterJavaScript",
+];
 
 function projectRank(id: ProjectId) {
-  const index = featuredIds.indexOf(id);
-  return index === -1 ? featuredIds.length : index;
+  const index = projectOrder.indexOf(id);
+  return index === -1 ? projectOrder.length : index;
 }
 
 export default function ProjectsPage({
