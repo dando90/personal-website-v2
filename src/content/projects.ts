@@ -58,7 +58,7 @@ export const projectsCopy = {
           "id": "reactNyTimesClone",
           "title": "React New York Times Clone",
           "imageAlt": "Screenshot of the React NY Times Clone project",
-          "description": "A React single-page application that fetches New York Times articles through its API and recreates the newspaper’s browsing experience.",
+          "description": "A React single-page app that recreates the New York Times browsing experience, with sections and search. Originally built with the NYT API, the demo now uses fictional articles.",
           "tags": [
             "React",
             "Context API",
@@ -174,7 +174,7 @@ export const projectsCopy = {
           "id": "reactNyTimesClone",
           "title": "React New York Times Clone",
           "imageAlt": "Schermata del progetto React NY Times Clone",
-          "description": "Una single-page app React che recupera articoli tramite l’API del New York Times e ricrea l’esperienza di navigazione del quotidiano.",
+          "description": "Single-page app in React che ricrea l’esperienza di navigazione del New York Times, con sezioni e ricerca. Nata con l’integrazione dell’API del NYT, oggi la demo usa articoli fittizi.",
           "tags": [
             "React",
             "Context API",
@@ -290,7 +290,7 @@ export const projectsCopy = {
           "id": "reactNyTimesClone",
           "title": "React New York Times Clone",
           "imageAlt": "Captura de pantalla del proyecto React NY Times Clone",
-          "description": "Una aplicación React de una sola página que obtiene artículos mediante la API de The New York Times y recrea la experiencia de navegación del periódico.",
+          "description": "Aplicación de página única en React que recrea la experiencia de navegación de The New York Times, con secciones y buscador. Originalmente integraba la API del NYT; ahora la demo utiliza artículos ficticios.",
           "tags": [
             "React",
             "Context API",
